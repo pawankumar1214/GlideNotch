@@ -1,0 +1,157 @@
+GLIDENOTCH    /    GLASS EDITION      1.0  •  PREVIEW FOR APPLE SILICON
+
+Free to use. These are independent apps. No product key, subscriptions or account.
+
+Start here
+──────────
+1. Use an Apple silicon Mac running macOS 14 or newer. See README.md to build the app.
+2. Once GlideNotch opens, look under the middle of the menu bar.
+   Click the arrow to collapse the panel, then hover or click to expand. Use the menu
+   bar icon to reopen, hide or quit. The panel sits on the primary screen.
+3. Try Files → Try a sales comparison with sample data → Compare. The demo shows a
+   total change of +10.00 and two column changes. Open Details or Draft email.
+   Workbook + draft ZIP saves both files. Nothing gets sent to anyone.
+4. With the panel focused, press Command-K. Try any of these, then press Return.
+
+       18% × 1250          See 225 in the calculator
+       25m                 Start a 25-minute session, replacing the current timer
+       task Review sales   Add a checkbox to Today
+       note Call at 2      Append a line to your note
+       qr Meeting room 1   Make a QR code
+       PDF                 Search PDF commands
+
+   Escape closes a tool or collapses the panel. Choose the gear to change the tint,
+   focus length and hover behavior. The compact panel can show the next meeting,
+   active countdown or file count.
+
+Optional trackpad companion
+───────────────────────────
+Glidepad is a separate app for trackpad gestures. If you already have it installed,
+keep using that copy. Otherwise, build it from the Glidepad repository and read its
+START-HERE.txt to try it in Practice mode. It uses
+its own Accessibility permission. Try holding the right Command key and sliding
+a finger up the trackpad's right edge. Release your finger before the key.
+GlideNotch can open the installed companion from System → Glidepad.
+
+Build on macOS
+──────────────
+This source checkout includes a local build script. Native controls and permissions
+still need verification on a Mac. See README.md for build and test instructions.
+
+For a local build, you can review Source and Build.command before running them.
+Apple's free Command Line Tools are needed only for this option. Install them if needed
+by running xcode-select --install in Terminal and completing Apple's installer.
+Then open Terminal, type /bin/zsh followed by a space, drag Build.command from the
+extracted folder onto Terminal, and press Return. The script compiles with Apple's SDK,
+signs and verifies a new local copy in your home Applications folder, then opens it.
+It leaves existing copies in place. Quit other copies before launching. The normal
+app and local rebuild have no npm or Python dependencies. Keep macOS protections on.
+
+For a quick alternative, open GlideNotch-Offline.html from scripts/standalone.py in a
+modern desktop browser. It includes its own scripts and can work offline. The browser
+edition has the same core file tools, Today, Clips, command bar and utilities. Native
+system controls, AirDrop and Mac OCR are available in the Mac app only. Browser and
+Mac data are separate. The browser's settings storage depends on local file support.
+
+Five workflows to try
+─────────────────────
+• Two reports → review pack
+  Choose two XLSX, CSV or TSV files. Put the baseline first. Choose a common row key
+  and optional amount field. Compare uses the first sheet and first populated row as
+  headers. It checks added, removed and shifted columns, duplicate IDs, IDs only in
+  one report and aggregated amount changes. The result contains Summary, Columns and
+  Keys to review. Inspect the numbers and edit the draft before copying or saving.
+
+• A scan → Word
+  Drop a PDF and select Word · DOCX. For scans, check Mac OCR. Word · page images
+  preserves the original appearance as pictures. Select an image and use Scan to Word
+  or Scan to text for a photo of a document.
+
+• A screenshot → a shareable copy
+  Paste an image on the Files tab or drop it there. Choose Cover details, then drag
+  rectangles across any sensitive areas. Undo the last rectangle as needed. Create the
+  PNG and check it with Preview before saving or using AirDrop. This tool covers only
+  the areas you select. The original is unchanged. Use as input chains another action.
+
+• A folder of photos → a smaller delivery
+  Select the photos inside the folder. Choose One PDF, batch resize or JPG size limit.
+  Use Save all as ZIP for several results. Rename + ZIP gives numbered copies using a
+  prefix. This works for mixed file types too. ZIP extraction flattens folder paths.
+
+• Completed tasks → a professional update
+  Add tasks in Today. Mark finished items and choose Draft work update to separate
+  completed and pending work. Edit and regenerate the draft. Export a quick note to
+  Word. Make a meeting card with an optional HTTPS call link and export an ICS file
+  for your calendar. Reminders are visual and depend on the app staying open.
+
+The Flows tab
+─────────────
+Choose a workflow and use the files already in the panel, or select a fresh batch.
+Pin favorites to sort them to the top. Press Command-K to find them by name. The
+photo and focus workflows can remember settings between sessions.
+
+• Search inside files checks text lines and spreadsheet rows for a literal phrase.
+  Export matching snippets and source names to Excel. Coverage lists limitations.
+  Results stop at 5,000 matching lines. Line numbers refer to extracted content.
+• Make one PDF combines PDFs, photos, Word text and plain text in the selected order.
+  Set the order in Files first. Interactive PDF fields and links may change.
+• Photo delivery makes numbered, size-limited JPEGs and bundles them in a ZIP.
+• Contact sheet produces a printable grid with filenames as captions.
+• Clean data pack exports trimmed, deduplicated data to XLSX, CSV and JSON.
+• Reading brief extracts sentences and possible action lines from each document and
+  makes Word and text copies. It does not generate or verify the source text.
+• Find duplicates locates byte-identical files and reports space used by copies.
+  It never deletes anything.
+• Focus session combines a task, a countdown and an optional Mac app group.
+
+More tools
+──────────
+• PDFs can be merged, compressed, rotated, split, reordered or extracted. Enter 3-1
+  to reverse three pages. Export selected pages to PNG or JPG.
+• Text, Markdown and DOCX inputs support plain text and text-based conversions to
+  PDF, HTML, Markdown and Word. HTML exports escape document content.
+• Convert XLSX, CSV, TSV and JSON arrays. Trim and remove duplicate rows or join
+  worksheets with matching headers. Preserve text IDs with leading zeros.
+• Clips holds text you add manually. Pin important snippets to keep them. Turn a
+  clip into a QR code, a brief, cleaned text, a work draft or a table.
+• Tools includes QR generation, JSON formatting, a calculator, unit conversions,
+  text comparison, word counts, world clocks, stopwatch, color contrast, Unix time,
+  encoding, and Markdown tables. Key sentences uses word frequency. No cloud AI.
+• Mac System offers media keys, window positioning, battery, available disk space,
+  a 45-minute keep-awake mode, app groups, favorite links and app launchers.
+  Office opens installed Excel, Outlook and Teams. Developer opens VS Code and Brave.
+  Glidepad is an optional separate trackpad app. The launcher needs it installed.
+  Availability depends on installed apps, hardware and macOS settings. Window controls
+  need a resizable foreground window. Restore remembers one window at a time.
+
+Privacy and limits
+──────────────────
+• Local processing. No sign-in, ads, telemetry or remote conversion service. Opening
+  HTTPS links launches your browser. AirDrop opens a recipient chooser and stages
+  a temporary local copy until normal app quit. External apps follow their own settings.
+• Only enable Accessibility for GlideNotch if you want its media and window controls.
+  File tools, timers and notes do not require it. No background clipboard logging.
+• Notes, tasks, pins, meeting links and settings are stored locally in plain text.
+  Avoid storing secrets. Clear personal data under Preferences. Clear the file list
+  separately or quit. Keep backup copies and save exports under new names.
+• Up to 50 inputs and 100 MB combined. Large scans can still run out of memory.
+  Process small page ranges for very large PDFs. Use standard unlocked documents.
+  Text-based conversion may change formatting, columns, tables, fonts and graphics.
+  OCR accuracy depends on language, scan quality and available Mac recognition.
+  PDF compression creates a flattened copy and can lose links, forms and text search.
+• Excel exports keep values. Styles, macros, formula logic, hidden-row settings and
+  some numeric display formats are not retained. Recalculate before exporting. Use
+  unique headers. Comparison is case-sensitive for row IDs, ignores surrounding
+  spaces and groups repeated IDs. Amount totals use valid numeric entries with IDs,
+  rounded per row to two decimals. Validate any totals before relying on them.
+• Image support varies by decoder. WebP export appears when available. GIFs and
+  other animated images are processed as stills. Images may be resized to stay
+  within the canvas limits. Use trusted inputs and verify the result before sharing.
+
+Developer notes
+───────────────
+Source contains the Objective-C host, native controls and modular HTML/CSS/JavaScript
+resources. The host uses AppKit, WebKit, Vision, IOKit and ApplicationServices.
+Third-party licenses are in Source/Resources/Notices.txt. The optional test directory
+contains synthetic examples and developer checks. It is separate from the app.
+

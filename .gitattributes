@@ -1,0 +1,5 @@
+Source/Resources/libraries.js linguist-vendored -diff
+*.icns binary
+*.xlsx binary
+*.pdf binary
+*.png binary
